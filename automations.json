@@ -1,0 +1,28 @@
+{
+  "dashboard": {
+    "title": "My Claude Projects",
+    "favicon": "https://cdn.prod.website-files.com/6875fdab8fc06f03ff749245/688f3bc3182993a64bcdcd15_Favicon.png",
+    "port": 5111
+  },
+  "sections": {
+    "weekly-meetings": "Weekly Recurring Meetings",
+    "monthly-meetings": "Monthly Recurring Meetings",
+    "quarterly-meetings": "Quarterly Recurring Meetings",
+    "1on1": "1:1s",
+    "other": "Other Automations",
+    "reports": "Reports",
+    "resources": "Resources / Tools",
+    "planning": "Planning"
+  },
+  "section_order": [
+    "weekly-meetings",
+    "monthly-meetings",
+    "quarterly-meetings",
+    "1on1",
+    "other",
+    "reports",
+    "resources",
+    "planning"
+  ],
+  "automations": []
+}

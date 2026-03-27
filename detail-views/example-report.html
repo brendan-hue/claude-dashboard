@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html><head>
+    <title>{{NAME}} - {{TITLE}}</title>
+    <meta charset="utf-8">
+    <style>{{CSS}}</style>
+</head><body>
+    <a href="/" class="back">&larr; All Projects</a>
+    <div class="header">
+        <h1>{{NAME}}</h1>
+        <span class="status" style="background:{{STATUS_COLOR}}">{{STATUS}}</span>
+    </div>
+    <p style="color:#26262699;margin-top:-8px;padding:0 32px">{{DESCRIPTION}}</p>
+
+    <div class="stats-grid">
+        <div class="stat-card"><div class="stat-value">{{BUILDS_COMPLETED}}</div><div class="stat-label">{{STAT1_LABEL}}</div></div>
+        <div class="stat-card"><div class="stat-value">{{ERRORS_COUNT}}</div><div class="stat-label">Errors</div></div>
+        <div class="stat-card"><div class="stat-value">{{LAST_RUN}}</div><div class="stat-label">Last Run</div></div>
+        <div class="stat-card"><div class="stat-value">{{SCHEDULE}}</div><div class="stat-label">Schedule</div></div>
+    </div>
+
+    <!-- Customize this section for your specific report -->
+    <section>
+        <h2>What This Report Covers</h2>
+        <div class="how-it-works">
+            <div class="step"><span class="step-num">1</span> Pulls closed-lost deals from your CRM for the previous month</div>
+            <div class="step"><span class="step-num">2</span> Enriches each record with relationship data, competitor info, and timeline</div>
+            <div class="step"><span class="step-num">3</span> Creates a structured database in Notion with 13 columns per account</div>
+            <div class="step"><span class="step-num">4</span> Emails a summary with total ARR lost and key patterns</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Data Sources</h2>
+        <div class="tags">{{SOURCES_HTML}}</div>
+    </section>
+
+    <section>
+        <h2>Links</h2>
+        <div class="how-it-works">{{LINKS_HTML}}</div>
+    </section>
+
+    <section>
+        <h2>Recent Errors</h2>
+        <div class="table-wrap"><table><tbody>{{ERRORS_ROWS}}</tbody></table></div>
+    </section>
+
+    <section>
+        <h2>Files</h2>
+        <div class="how-it-works">
+            <div class="step">Run Script: <code>{{RUN_SCRIPT}}</code></div>
+            <div class="step">Logs: <code>{{LOG_DIR}}</code></div>
+            <div class="step">Launchd: <code>{{LAUNCHD_ID}}</code></div>
+        </div>
+    </section>
+</body></html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html><head>
+    <title>{{NAME}} - {{TITLE}}</title>
+    <meta charset="utf-8">
+    <style>{{CSS}}</style>
+</head><body>
+    <a href="/" class="back">&larr; All Projects</a>
+    <div class="header">
+        <h1>{{NAME}}</h1>
+        <span class="status" style="background:{{STATUS_COLOR}}">{{STATUS}}</span>
+    </div>
+    <p style="color:#26262699;margin-top:-8px;padding:0 32px">{{DESCRIPTION}}</p>
+
+    <div class="stats-grid">
+        <div class="stat-card"><div class="stat-value">{{BUILDS_COMPLETED}}</div><div class="stat-label">{{STAT1_LABEL}}</div></div>
+        <div class="stat-card"><div class="stat-value">{{ERRORS_COUNT}}</div><div class="stat-label">Errors</div></div>
+        <div class="stat-card"><div class="stat-value">{{LAST_RUN}}</div><div class="stat-label">Last Run</div></div>
+        <div class="stat-card"><div class="stat-value">{{SCHEDULE}}</div><div class="stat-label">Schedule</div></div>
+    </div>
+
+    <section>
+        <h2>How It Works</h2>
+        <div class="how-it-works">
+            <div class="step"><span class="step-num">1</span> Scans configured data sources for updates relevant to your team</div>
+            <div class="step"><span class="step-num">2</span> Identifies key topics, blockers, wins, and action items</div>
+            <div class="step"><span class="step-num">3</span> Builds a structured agenda page in Notion</div>
+            <div class="step"><span class="step-num">4</span> Emails the organizer a summary with a link to the agenda</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Data Sources</h2>
+        <div class="tags">{{SOURCES_HTML}}</div>
+    </section>
+
+    <section>
+        <h2>Links</h2>
+        <div class="how-it-works">{{LINKS_HTML}}</div>
+    </section>
+
+    <section>
+        <h2>Recent Logs</h2>
+        <div class="log-box">{{LOG_ROWS}}</div>
+    </section>
+
+    <section>
+        <h2>Files</h2>
+        <div class="how-it-works">
+            <div class="step">Run Script: <code>{{RUN_SCRIPT}}</code></div>
+            <div class="step">Logs: <code>{{LOG_DIR}}</code></div>
+            <div class="step">Launchd: <code>{{LAUNCHD_ID}}</code></div>
+        </div>
+    </section>
+</body></html>

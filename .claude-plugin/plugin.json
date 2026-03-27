@@ -1,0 +1,11 @@
+{
+  "name": "claude-dashboard",
+  "description": "A config-driven local dashboard for tracking and running Claude-built automations. Vitable-branded with custom detail views.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Brendan Mullins",
+    "email": "brendan@vitablehealth.com"
+  },
+  "license": "MIT",
+  "keywords": ["dashboard", "automations", "monitoring", "vitable"]
+}
